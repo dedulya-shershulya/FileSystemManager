@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileSystemManager", "FileSystemManager\FileSystemManager.csproj", "{FCC31583-CED0-4CAD-BA00-CAF0B4E15899}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileSystemManager.Tests", "FileSystemManager.Tests\FileSystemManager.Tests.csproj", "{4014B4C8-3ED0-4386-9166-EB047AB96104}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{FCC31583-CED0-4CAD-BA00-CAF0B4E15899}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FCC31583-CED0-4CAD-BA00-CAF0B4E15899}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FCC31583-CED0-4CAD-BA00-CAF0B4E15899}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4014B4C8-3ED0-4386-9166-EB047AB96104}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4014B4C8-3ED0-4386-9166-EB047AB96104}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4014B4C8-3ED0-4386-9166-EB047AB96104}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4014B4C8-3ED0-4386-9166-EB047AB96104}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
